@@ -533,7 +533,7 @@ with tab3:
     
     # Lucky user logic
     if not st.session_state["playlist_disabled"]:
-        if len(choices) <=690:
+        if len(choices) <=693:
             default_name = "🎤 Atlantic Playlist: Baseline Beats"
             use_default = st.checkbox("Use default playlist name", value=True)
             

@@ -443,7 +443,7 @@ def create_playlist_from_dataframe(playlist_name, unique_songs, start_date, end_
         total = len(unique_songs)
         st.caption(f"Scope: {st.session_state.get('scope')}")
         
-        for i, (_, row) in enumerate(unique_songs.iloc[:666].iterrows()):
+        for i, (_, row) in enumerate(unique_songs.iloc[:693].iterrows()):
             track_id = search_spotify_track(
                 row["song"], row["artist"],
                 {"Authorization": f"Bearer {access_token}"}
