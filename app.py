@@ -471,6 +471,8 @@ with tab3:
                 st.success("🎬 [Open Atlantic YouTube Playlist](https://www.youtube.com/playlist?list=PLBChOhhsjajo&si=GUGnlGo8QHt2UID4)")
                 st.success("🎬 [Open Atlantic UK YouTube Playlist](https://youtube.com/playlist?list=PLCvr4P68U0Ps&si=GUGnlGo8QHt2UID4)")
                 st.success("🎬 [Open Atlantic US YouTube Playlist](https://www.youtube.com/playlist?list=PLUCi8yB4-YJA&si=GUGnlGo8QHt2UID4)")
+                st.success("🎬 [Open Atlantic South Korea YouTube Playlist](https://www.youtube.com/playlist?list=PLWeYT4wcg2P4&si=GUGnlGo8QHt2UID4)")
+                st.success("🎬 [Open Atlantic France YouTube Playlist](https://www.youtube.com/playlist?list=PLUCi8yB4-YJA&si=GUGnlGo8QHt2UID4)")
         else:
             st.warning("YouTube API key not configured.")
 
@@ -478,7 +480,7 @@ with tab3:
     try:
         token = get_spotify_token_cached()
         headers = {"Authorization": f"Bearer {token}"}
-        result = search_spotify_track(song, artist, headers)
+        result = None, None #search_spotify_track(song, artist, headers)
             
         if result is not None:
             track_id, preview_url = result
@@ -497,6 +499,8 @@ with tab3:
         st.success("🎶 [Open Atlantic Spotify Playlist](https://open.spotify.com/playlist/3JeZAwR79rBQzFdBnEBEnt)")
         st.success("🎶 [Open Atlantic UK Spotify Playlist](https://open.spotify.com/playlist/4ar8iua1eZDmraYonUQDC0)")
         st.success("🎶 [Open Atlantic US Spotify Playlist](https://open.spotify.com/playlist/7n5onWFe08lAOe8UsiGgNu)")
+        st.success("🎶 [Open Atlantic South Korea Spotify Playlist](https://open.spotify.com/playlist/0xe2rOP8KLFaUHcyE8xqSq)")
+        st.success("🎶 [Open Atlantic France Spotify Playlist]()")
 
     st.divider()
     st.subheader("📀 Create a Spotify Playlist")
