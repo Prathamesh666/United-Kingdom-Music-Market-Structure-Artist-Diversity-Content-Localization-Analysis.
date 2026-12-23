@@ -500,7 +500,7 @@ with tab3:
         st.success("🎶 [Open Atlantic UK Spotify Playlist](https://open.spotify.com/playlist/4ar8iua1eZDmraYonUQDC0)")
         st.success("🎶 [Open Atlantic US Spotify Playlist](https://open.spotify.com/playlist/7n5onWFe08lAOe8UsiGgNu)")
         st.success("🎶 [Open Atlantic South Korea Spotify Playlist](https://open.spotify.com/playlist/0xe2rOP8KLFaUHcyE8xqSq)")
-        st.success("🎶 [Open Atlantic France Spotify Playlist]()")
+        st.success("🎶 [Open Atlantic France Spotify Playlist](https://open.spotify.com/playlist/1dlyE4cbiAj8puKjGCCmU9)")
 
     st.divider()
     st.subheader("📀 Create a Spotify Playlist")
